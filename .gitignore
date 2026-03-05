@@ -1,0 +1,11 @@
+*.sln
+*.slnx
+*.csproj
+*.unityproj
+.vscode/
+Assets/Art
+Assets/Audio
+Library/
+Temp/
+UserSettings/
+Logs/
